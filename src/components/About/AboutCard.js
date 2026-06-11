@@ -11,9 +11,19 @@ function AboutCard() {
             Hi Everyone, I am <span className="purple">Anisha Sahu </span>
             from <span className="purple"> Greater Noida, India.</span>
             <br />
-            I am currently doing B.Tech CSE at Galgotias University.
+            I am currently doing B.Tech CSE at Galgotias University and I like
+            building products that feel thoughtful from the first screen to the
+            last interaction.
             <br />
-            My journey began when I realized “Hello World” wasn’t just a program – it was an invitation to build universes where pixels dance and APIs whisper secrets.
+            My journey began when I realized “Hello World” wasn’t just a program
+            - it was an invitation to build useful, visual, and interactive
+            experiences that people actually enjoy using.
+            <br />
+            <br />
+            I enjoy working on interfaces that mix structure and style: layout,
+            typography, motion, and the details that make a page feel complete.
+            I am equally comfortable exploring Android ideas, frontend systems,
+            and backend flows when a project needs the full stack.
             <br />
             <br />
             Apart from coding, some other activities that I love to do!
@@ -27,6 +37,12 @@ function AboutCard() {
             </li>
             <li className="about-activity">
               <ImPointRight /> Reading (Fiction)
+            </li>
+            <li className="about-activity">
+              <ImPointRight /> Exploring UI inspiration and visual references
+            </li>
+            <li className="about-activity">
+              <ImPointRight /> Learning new tools and production workflows
             </li>
           </ul>
 
